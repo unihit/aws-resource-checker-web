@@ -22,6 +22,7 @@ test('WAR command flag is opt-in with strict boolean input',()=>{
 
 test('legacy JSON keeps existing tables and explicitly lacks WAR',()=>{
   const r=clone(data.sample);delete r.war;
+  delete r.war_enabled;
   assert.equal(M.parseReport(r),r);
   assert.equal(M.warView(r).available,false);
   assert.match(M.warView(r).message,/포함되어 있지/);
