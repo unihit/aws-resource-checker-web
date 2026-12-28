@@ -93,3 +93,4 @@ test('page retains CSP and local-file behavior; WAR uses safe text nodes',()=>{
   assert.ok(!page.includes('.innerHTML'));
   assert.ok(page.includes('title.textContent=label'));
 });
+test('temporary required check verification', () => assert.fail('Intentional CI failure for branch protection verification'));
